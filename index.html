@@ -71,6 +71,8 @@ footer{padding:28px 0 100px;text-align:center;font-size:13px;color:var(--mut);bo
 @media(min-width:760px){.rs figure{width:300px}}
 @keyframes rs{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.rs{overflow-x:auto;-webkit-mask-image:none;mask-image:none}}
+.info{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.ico{font-size:28px;line-height:1;display:block}
 .addr{margin-top:14px;font-weight:600}
 .aboutimg{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;border:1px solid var(--line);display:block}
 .gal{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:28px}
@@ -225,10 +227,21 @@ section::before{content:'';position:absolute;top:0;left:50%;width:min(80%,620px)
 </div></section>
 
 <section class="alt"><div class="wrap">
+  <span class="tag">Atendimento</span>
+  <h2>Informações de atendimento</h2>
+  <div class="grid info">
+    <div class="card"><span class="ico" aria-hidden="true">🕘</span><h3>Horário</h3><p>Segunda a sábado, das 9h às 20h, com hora marcada</p></div>
+    <div class="card"><span class="ico" aria-hidden="true">⏱️</span><h3>Duração da sessão</h3><p>De 50 min a 1h10, conforme o caso</p></div>
+    <div class="card"><span class="ico" aria-hidden="true">💳</span><h3>Pagamento</h3><p>Pix ou cartão de crédito</p></div>
+    <div class="card"><span class="ico" aria-hidden="true">📍</span><h3>Local</h3><p>Candelária, Natal/RN</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
   <span class="tag">Dúvidas</span>
   <h2>Perguntas frequentes</h2>
   <details><summary>Preciso de encaminhamento médico?</summary><p>Não necessariamente. Na avaliação, identificamos o que você precisa e, se for o caso, orientamos sobre exames ou outros profissionais.</p></details>
-  <details><summary>Quanto tempo dura a sessão?</summary><p>Confirmo a duração e o formato no agendamento, de acordo com o seu caso.</p></details>
+  <details><summary>Quanto tempo dura a sessão?</summary><p>De 50 minutos a 1h10, conforme o seu caso.</p></details>
   <details><summary>Atende quem não pratica esporte?</summary><p>Sim. O cuidado serve para qualquer pessoa que queira se movimentar melhor e com menos dor.</p></details>
   <details><summary>Como agendo?</summary><p>É só clicar em qualquer botão desta página e chamar no WhatsApp.</p></details>
 </div></section>
