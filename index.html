@@ -64,8 +64,8 @@ footer{padding:28px 0 100px;text-align:center;font-size:13px;color:var(--mut);bo
 .hero-photo figcaption small{display:block;font:500 13px Inter,sans-serif;color:var(--mut);text-transform:none;letter-spacing:0}
 .formacao{font-size:24px;margin:28px 0 10px}
 .rs{overflow:hidden;margin-top:32px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.rs-track{display:flex;width:max-content;animation:rs var(--rs-d,40s) linear infinite}
-.rs:hover .rs-track{animation-play-state:paused}
+.rs-track{display:flex;width:max-content;will-change:transform;backface-visibility:hidden;animation:rs var(--rs-d,40s) linear infinite}
+@media(hover:hover){.rs:hover .rs-track{animation-play-state:paused}}
 .rs figure{flex:none;width:250px;margin:0 16px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
 .rs img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block;cursor:zoom-in}
 @media(min-width:760px){.rs figure{width:300px}}
@@ -193,11 +193,11 @@ section::before{content:'';position:absolute;top:0;left:50%;width:min(80%,620px)
 <section id="resultados"><div class="wrap"><span class="tag">Depoimentos</span><h2>Resultados</h2><p class="lead">O que meus pacientes dizem depois de voltar a treinar, trabalhar e viver sem dor.</p></div>
 <!-- Para adicionar mais prints: salve a imagem na pasta img/ e copie uma linha <figure> abaixo. O loop se ajusta sozinho. -->
 <div class="rs"><div class="rs-track">
-    <figure><img loading="lazy" decoding="async" src="img/resultado-1.jpg" width="720" height="900" alt="Depoimento de paciente no WhatsApp: treino quase 100% sem dor nas costas"></figure>
-    <figure><img loading="lazy" decoding="async" src="img/resultado-2.jpg" width="720" height="900" alt="Depoimento de paciente no WhatsApp: treino sem dor e alívio após a sessão"></figure>
-    <figure><img loading="lazy" decoding="async" src="img/resultado-3.jpg" width="720" height="900" alt="Depoimento de paciente no WhatsApp: feliz com os resultados e pedindo nova sessão"></figure>
-    <figure><img loading="lazy" decoding="async" src="img/resultado-4.jpg" width="720" height="900" alt="Depoimento de paciente no WhatsApp: lombar e postura muito melhores"></figure>
-    <figure><img loading="lazy" decoding="async" src="img/resultado-5.jpg" width="720" height="900" alt="Depoimento de paciente no WhatsApp: saiu novo da sessão, gratidão pela parceria"></figure>
+    <figure><img decoding="async" src="img/resultado-1.jpg" width="720" height="900" alt="Depoimento de paciente no WhatsApp: treino quase 100% sem dor nas costas"></figure>
+    <figure><img decoding="async" src="img/resultado-2.jpg" width="720" height="900" alt="Depoimento de paciente no WhatsApp: treino sem dor e alívio após a sessão"></figure>
+    <figure><img decoding="async" src="img/resultado-3.jpg" width="720" height="900" alt="Depoimento de paciente no WhatsApp: feliz com os resultados e pedindo nova sessão"></figure>
+    <figure><img decoding="async" src="img/resultado-4.jpg" width="720" height="900" alt="Depoimento de paciente no WhatsApp: lombar e postura muito melhores"></figure>
+    <figure><img decoding="async" src="img/resultado-5.jpg" width="720" height="900" alt="Depoimento de paciente no WhatsApp: saiu novo da sessão, gratidão pela parceria"></figure>
 </div></div></section>
 
 <section class="alt"><div class="wrap about rev">
